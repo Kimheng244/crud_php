@@ -21,7 +21,7 @@
         </nav>
    </header>
    <main class="container">
-        <form method="post" action="user.php" class="container shadow col-5 p-5 mt-3">
+        <form method="post" action="insert.php" class="container shadow col-5 p-5 mt-3">
             <div class="mb-3 text-center ">
                 <h3>Register Form</h3>
                 <p class="text-secondary">Register with us for making a bright.</p>
@@ -51,11 +51,11 @@
             </div>
             <div class="mb-3">
                 <label for="pw" class="form-label">Password <span class="text-danger">*</span></label>
-                <input type="password" class="form-control" id="pw" name="pw" placeholder="#########">
+                <input type="password" class="form-control" id="pass" name="pass" placeholder="#########">
             </div>
             <div class="mb-3">
                 <label for="cpw" class="form-label">Confirm Password</label>
-                <input type="password" class="form-control" id="cpw" name="cpw" placeholder="#########">
+                <input type="password" class="form-control" id="cpass" name="cpass" placeholder="#########">
             </div>
             <button type="submit" name="submitbtn" class="btn btn-primary">Submit</button>
         </form>

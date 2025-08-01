@@ -22,7 +22,7 @@
             </ul>
         </nav>
    </header>
-   <main class="congtainer pt-5">
+   <main class="container pt-5">
         <table class="table table-hover table-striped align-middle text-center shadow ">
             <thead class="table-dark">
                 <tr>
@@ -32,7 +32,7 @@
                     <th>Password</th>
                     <th>Creation Date</th>
                     <th>Action</th>
-                </tr>
+                </tr> 
             </thead>
             <tbody>
                 <?php
@@ -43,17 +43,19 @@
                     
                     if(mysqli_num_rows($res)>0){
                         foreach($res as $row){
-
+                            
                 ?>
-                    <td><?= $row['id'] ?></td>
-                    <td><?= $row['name'] ?></td>
-                    <td><?= $row['email'] ?></td>
-                    <td><?= $row['pass'] ?></td>
-                    <td><?= $row['cr_date'] ?></td>
+                    <tr class="">
+                        <td><?= $row['id'] ?></td>
+                        <td><?= $row['name'] ?></td>
+                        <td><?= $row['email'] ?></td>
+                        <td><?= $row['pass'] ?></td>
+                        <td><?= $row['cr_date'] ?></td>
+                    </tr>
                 <tr>
                     <td>
                         <article class="d-flex gap-2 justify-content-center">
-                            <a href="" class="btn btn-danger"><i class="bi bi-pencil-square"></i>  Edit</a>
+                            <a href="" class="btn btn-danger "><i class="bi bi-pencil-square"></i>Edit</a>
                             <a href="" class="btn btn-warning"><i class="bi bi-trash3"></i> Delete</a>
                         </article>
                     </td>
